@@ -1,0 +1,6 @@
+{
+  "_ayuda": "Títulos de los videos para la sección Videos de la web. Los que tienen 'destacado' salen arriba. Un video nuevo en esta carpeta aparece solo en la web (si no está acá, sale como 'Novedad del día' con su fecha).",
+  "delben-que-es.mp4": { "titulo": "¿Qué es DELBEN?", "texto": "El sistema explicado en menos de un minuto.", "destacado": 1 },
+  "delben-para-tu-empresa.mp4": { "titulo": "DELBEN para tu empresa", "texto": "Se adapta a cualquier rubro: seguridad, limpieza, mantenimiento y más.", "destacado": 2 },
+  "delben-paginas-web.mp4": { "titulo": "Páginas web a medida", "texto": "Creamos la página de tu empresa.", "destacado": 3 }
+}

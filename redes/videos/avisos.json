@@ -1,0 +1,14 @@
+{
+ "_nota": "Lo escribe la tarea diaria de redes (Buffer). El bot de Telegram (avisarPublicacionesRedes en sgi-app/apps-script/PuenteGitHub.gs) lo lee cada 30 min y le manda a Fernando cada publicación nueva. Guardar solo las últimas 20.",
+ "avisos": [
+  {
+   "id": "2026-12-05-redes",
+   "fecha": "2026-12-05",
+   "tema": "Flota",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-05-3.mp4",
+   "texto": "🚗 ¿Sabés en qué estado están tus móviles hoy?\n\nCon DELBEN el control de flota se hace todos los días desde el celular:\n✅ Control diario con fotos\n📄 Informe en PDF directo al supervisor\n🛣️ Kilometraje y vencimientos siempre a mano\n\nMenos papeles, más control. Escribinos por WhatsApp al 11 4088-7543 📲\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n#DELBEN #DelbenSGI #ControlDeFlota #GestionDeFlota #Moviles #SeguridadPrivada #Gestion #Pymes",
+   "detalle": "Instagram 12:00"
+  }
+ ]
+}
