@@ -1,0 +1,59 @@
+{
+ "_nota": "Lo escribe la tarea diaria de redes (Buffer). El bot de Telegram (avisarPublicacionesRedes en sgi-app/apps-script/PuenteGitHub.gs) lo lee cada 30 min y le manda a Fernando cada publicación nueva. Guardar solo las últimas 20.",
+ "avisos": [
+  {
+   "id": "2026-12-05-redes",
+   "fecha": "2026-12-05",
+   "tema": "Flota",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-05-3.mp4",
+   "texto": "🚗 ¿Sabés en qué estado están tus móviles hoy?\n\nCon DELBEN el control de flota se hace todos los días desde el celular:\n✅ Control diario con fotos\n📄 Informe en PDF directo al supervisor\n🛣️ Kilometraje y vencimientos siempre a mano\n\nMenos papeles, más control. Escribinos por WhatsApp al 11 4088-7543 📲\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n#DELBEN #DelbenSGI #ControlDeFlota #GestionDeFlota #Moviles #SeguridadPrivada #Gestion #Pymes",
+   "detalle": "Instagram 12:00"
+  },
+  {
+   "id": "2026-12-06-redes",
+   "fecha": "2026-12-06",
+   "tema": "Minuta operativa",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-06-3.mp4",
+   "texto": "📋 ¿Cada servicio tiene su minuta operativa al día?\n\nCon DELBEN la supervisión queda registrada desde el celular:\n✅ Recorridas y novedades\n📸 Fotos y PDF automático\n🗂️ Historial por cliente\n\nTodo ordenado y a mano cuando lo necesitás. Escribinos por WhatsApp al 11 4088-7543 📲\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n#DELBEN #DelbenSGI #MinutaOperativa #Supervision #SeguridadPrivada #Gestion #Pymes",
+   "detalle": "Instagram 12:00"
+  },
+  {
+   "id": "2026-12-07-redes",
+   "fecha": "2026-12-07",
+   "tema": "Documentación",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-07-2.mp4",
+   "detalle": "Instagram 13:00 · LinkedIn 12:30 · X 15:00",
+   "texto": "📂 ¿Los papeles del personal y de los vehículos están en mil carpetas?\n\nCon DELBEN tenés toda la documentación en un solo lugar:\n✅ Personal, vehículos y ART\n⏰ Vencimientos avisados a tiempo\n📲 Se comparte en un toque\n\nMenos búsquedas, más orden. Escribinos por WhatsApp al 11 4088-7543 💬\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n#DELBEN #DelbenSGI #Documentacion #Vencimientos #SeguridadPrivada #Gestion #Pymes"
+  },
+  {
+   "id": "2026-12-11-redes",
+   "fecha": "2026-12-11",
+   "tema": "pantallas · licencias con firma digital · abono mensual a medida · lofi",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-11-v2.mp4",
+   "detalle": "Instagram 13:00 · LinkedIn 12:30 · X 15:00",
+   "texto": "¿Todavía firmás licencias en papel? 📝\n\nCon DELBEN el personal pide la licencia desde el celular y el supervisor la aprueba con firma digital ✍️📱 Vacaciones, estudio, días personales… todo queda guardado y a mano, sin planillas que se pierden.\n\n💼 Pagás un abono mensual a la medida de lo que tu empresa necesita.\n📲 Escribinos por WhatsApp: 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #Licencias #FirmaDigital #RecursosHumanos #GestionDePersonal #Pymes"
+  },
+  {
+   "id": "2026-12-12-redes",
+   "fecha": "2026-12-12",
+   "tema": "antes_despues · control de combustible · elegís solo los módulos que usás · electronica",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-12-v2.mp4",
+   "detalle": "Instagram 12:00 · LinkedIn 12:30 · X 15:00",
+   "texto": "⛽ ¿Sabés cuánto combustible gasta cada móvil de tu empresa?\n\nChau tickets en la guantera y kilometraje anotado a mano 📝❌\nCon Delben cada carga queda registrada con foto y litros 📸, ves el kilometraje por móvil y sacás el resumen del mes en PDF, desde el celular o la PC 📱💻\n\n✅ Elegís solo los módulos que usás: pagás solo lo que usás y sumás más cuando quieras.\n\n📲 Escribinos por WhatsApp: 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #ControlDeCombustible #Flota #GestionEmpresarial #Pymes #Seguridad"
+  },
+  {
+   "id": "2026-12-12-redes-voz",
+   "fecha": "2026-12-12",
+   "tema": "antes_despues · control de combustible · elegís solo los módulos que usás · corporativa · voz Andrea (versión CON VOZ, usá esta)",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-12-v3.mp4",
+   "detalle": "X 15:00 con voz (Instagram y LinkedIn ya habían salido sin voz)",
+   "texto": "⛽ ¿Sabés cuánto combustible gasta cada móvil de tu empresa?\n\nChau tickets en la guantera y kilometraje anotado a mano 📝❌\nCon Delben cada carga queda registrada con foto y litros 📸, ves el kilometraje por móvil y sacás el resumen del mes en PDF, desde el celular o la PC 📱💻\n\n✅ Elegís solo los módulos que usás: pagás solo lo que usás y sumás más cuando quieras.\n\n📲 Escribinos por WhatsApp: 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #ControlDeCombustible #Flota #GestionEmpresarial #Pymes #Seguridad"
+  }
+ ]
+}

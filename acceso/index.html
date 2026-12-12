@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script>(function(){try{if(window.top!==window)return;var ua=navigator.userAgent||"";if(/; wv\)/.test(ua))return;if(navigator.standalone||(window.matchMedia&&(matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches||matchMedia("(display-mode: minimal-ui)").matches)))return;if(String(document.referrer).indexOf("android-app://")===0)return;if(/[?&]quedar=1/.test(location.search))return;var d={},n=0;try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i),v=localStorage.getItem(k);if(v!=null&&v.length<200000){d[k]=v;n++;}}}catch(e){}var u="https://delbensgi.com.ar"+location.pathname.replace(/^\/Delben(?=\/|$)/,"")+location.search,r=location.hash||"";if(n){u+="#__delben="+encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(d)))))+"|"+encodeURIComponent(r);}else u+=r;location.replace(u);}catch(e){}})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal DELBEN</title>
+<link rel="icon" type="image/png" sizes="64x64" href="/Delben/iconos/sgi-64.png">
+<link rel="apple-touch-icon" href="/Delben/iconos/sgi-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+/* =====================================================================
+   PORTAL DE ACCESO DELBEN
+   Cada persona entra con su usuario del SGI y ve las apps de su perfil con su instructivo.
+   La lista de apps y quién ve cada una está en apps.js (al lado de este archivo).
+   ===================================================================== */
+:root{ --font-head:'Rajdhani',sans-serif; --font-body:'Source Sans 3',sans-serif; --text:#111827; --text2:#4b5563; --azul:#0c3078; }
+*{box-sizing:border-box;margin:0;padding:0;}
+html{min-height:100%;background:linear-gradient(180deg,#bcd9f7 0%,#8ec4f5 40%,#63aeff 100%) #63aeff;}
+body{font-family:var(--font-body);color:var(--text);min-height:100vh;padding:0 16px 40px;display:flex;flex-direction:column;align-items:center;}
+.logo{width:300px;max-width:70vw;height:auto;display:block;margin:18px auto 0;mix-blend-mode:multiply;}
+.titulo{font-family:var(--font-head);font-weight:700;font-size:1.5rem;letter-spacing:3px;text-transform:uppercase;color:var(--azul);text-align:center;margin-top:4px;}
+.subtitulo{color:#1f3b63;font-size:.95rem;text-align:center;margin-top:2px;}
+[hidden]{display:none !important;}
+
+/* Ingreso */
+.login{width:100%;max-width:380px;margin-top:22px;background:rgba(255,255,255,.95);border-radius:16px;padding:24px 22px;box-shadow:0 10px 30px rgba(0,0,0,.2);}
+.login h2{font-family:var(--font-head);font-size:1.3rem;color:var(--azul);letter-spacing:1px;margin-bottom:4px;}
+.login p{color:var(--text2);font-size:.9rem;margin-bottom:14px;}
+.campo{display:block;margin-bottom:12px;font-weight:600;font-size:.88rem;color:#1f2937;}
+.campo input{display:block;width:100%;margin-top:5px;padding:11px 12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;font-size:1rem;}
+.campo input:focus{outline:2px solid #1e6fc8;border-color:#1e6fc8;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:50px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer;}
+.btn-prim{width:100%;background:linear-gradient(135deg,#1040a0,#1e6fc8);color:#fff;font-size:1rem;}
+.btn-prim:disabled{opacity:.6;cursor:wait;}
+.error{color:#b91c1c;font-weight:600;font-size:.9rem;margin-top:10px;min-height:1.2em;}
+.ojo{position:relative;} .ojo button{position:absolute;right:10px;bottom:9px;background:none;border:none;color:#64748b;cursor:pointer;font-size:1rem;}
+
+/* Portal */
+.barra{width:100%;max-width:1100px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px;background:rgba(255,255,255,.92);border-radius:14px;padding:12px 16px;box-shadow:0 4px 16px rgba(0,0,0,.12);}
+.barra .hola{flex:1;min-width:200px;}
+.barra .hola b{font-family:var(--font-head);font-size:1.25rem;color:var(--azul);letter-spacing:.5px;}
+.chip{display:inline-block;margin-left:6px;padding:2px 10px;border-radius:50px;background:#e0ecff;color:#1040a0;font-weight:700;font-size:.8rem;vertical-align:middle;}
+.btn-sec{background:#fff;border:1px solid #cbd5e1;color:#1f2937;padding:8px 14px;font-size:.9rem;}
+.btn-sec:hover{background:#f1f5f9;}
+.seccion{width:100%;max-width:1100px;margin-top:20px;}
+.seccion h3{font-family:var(--font-head);font-size:1.2rem;letter-spacing:2px;text-transform:uppercase;color:var(--azul);margin:0 0 10px 4px;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.app{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 8px 24px rgba(0,0,0,.3);transition:transform .15s,box-shadow .15s,filter .15s;}
+.app:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.42);filter:brightness(1.06);}
+.app-main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:22px 14px 14px;text-align:center;color:#fff;cursor:pointer;background:none;border:none;font:inherit;}
+.app-img{width:76px;height:76px;border-radius:18px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.3);overflow:hidden;flex-shrink:0;}
+.app-img img{width:100%;height:100%;object-fit:cover;}
+.app-img i{font-size:2.2rem;color:var(--a);}
+.app-main h2{font-family:var(--font-head);font-size:1.15rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;text-shadow:0 2px 6px rgba(0,0,0,.45);}
+.app-main p{font-size:.88rem;line-height:1.3;opacity:.94;}
+.app-actions{display:flex;gap:6px;padding:10px;background:rgba(0,0,0,.18);border-top:1px solid rgba(255,255,255,.18);flex-wrap:wrap;justify-content:center;}
+.accion{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:50px;cursor:pointer;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.8);color:#fff;font:inherit;font-weight:700;font-size:.82rem;text-decoration:none;white-space:nowrap;}
+.accion:hover{background:rgba(255,255,255,.32);}
+.accion.guia{background:#ffd60a;border-color:#ffd60a;color:#3a2a00;}
+.guias{background:rgba(255,255,255,.94);border-radius:14px;padding:6px;box-shadow:0 4px 16px rgba(0,0,0,.12);}
+.guias a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;color:var(--text);text-decoration:none;}
+.guias a:hover{background:#eef6ff;}
+.guias .g-ic{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,var(--a),var(--b));flex-shrink:0;}
+.guias b{display:block;} .guias small{color:var(--text2);}
+.guias .fa-chevron-right{margin-left:auto;color:#94a3b8;}
+.vacio{background:rgba(255,255,255,.92);border-radius:14px;padding:18px;color:var(--text2);text-align:center;}
+.escr{width:100%;max-width:1100px;margin-top:16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-radius:14px;padding:14px 18px;color:#fff;background:linear-gradient(135deg,#7c3aed,#2563eb);box-shadow:0 8px 24px rgba(0,0,0,.25);}
+.escr img{width:52px;height:52px;border-radius:12px;background:#fff;flex-shrink:0;}
+.escr div{flex:1;min-width:220px;} .escr b{font-family:var(--font-head);font-size:1.15rem;letter-spacing:1px;text-transform:uppercase;display:block;} .escr small{opacity:.95;font-size:.88rem;}
+.escr a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:50px;background:#ffd60a;color:#3a2a00;font-weight:800;text-decoration:none;white-space:nowrap;}
+.escr a:hover{filter:brightness(1.07);}
+.footer{margin-top:34px;color:#1f3b63;font-size:.82rem;letter-spacing:1px;text-align:center;}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:#111827;color:#fff;padding:10px 20px;border-radius:50px;font-weight:600;font-size:.92rem;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .25s,opacity .25s;z-index:50;opacity:0;pointer-events:none;max-width:92vw;text-align:center;}
+.toast.ver{transform:translateX(-50%) translateY(0);opacity:1;}
+.cargando{margin-top:40px;color:var(--azul);font-weight:700;}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(3,1fr);}}
+@media (max-width:720px){.grid{grid-template-columns:repeat(2,1fr);gap:10px;}.logo{width:220px;}}
+@media (max-width:440px){
+  .grid{grid-template-columns:1fr;}
+  .app-main{flex-direction:row;justify-content:flex-start;text-align:left;padding:14px;gap:14px;}
+  .app-img{width:56px;height:56px;border-radius:14px;}
+  .logo{width:180px;} .titulo{font-size:1.2rem;}
+}
+</style>
+</head>
+<body>
+<img class="logo" src="logo.webp" alt="Delben - Sistema de Gestión Integral">
+<div class="titulo">Portal DELBEN</div>
+<div class="subtitulo" id="sub">Tus aplicaciones e instructivos en un solo lugar</div>
+
+<div class="cargando" id="vCargando">Abriendo…</div>
+
+
+<form class="login" id="vLogin" hidden autocomplete="on">
+  <h2>Ingresar</h2>
+  <p>Con tu usuario y contraseña del SGI.</p>
+  <label class="campo">Usuario<input id="lUsuario" name="username" autocomplete="username" autocapitalize="none" required></label>
+  <label class="campo ojo">Contraseña<input id="lClave" name="password" type="password" autocomplete="current-password" required>
+    <button type="button" id="lVer" title="Mostrar la contraseña"><i class="fa-regular fa-eye"></i></button></label>
+  <button class="btn btn-prim" id="lOk" type="submit"><i class="fa-solid fa-right-to-bracket"></i>Ingresar</button>
+  <div class="error" id="lError"></div>
+</form>
+
+
+<div id="vPortal" hidden style="width:100%;display:flex;flex-direction:column;align-items:center">
+  <div class="barra">
+    <div class="hola">Hola, <b id="pNombre"></b><span class="chip" id="pPerfil"></span></div>
+    <button class="btn btn-sec" id="pActualizar" title="Volver a cargar tus aplicaciones"><i class="fa-solid fa-rotate"></i>Actualizar</button>
+    <button class="btn btn-sec" id="pSalir"><i class="fa-solid fa-right-from-bracket"></i>Salir</button>
+  </div>
+  <div class="escr">
+    <img src="../escritorio/icono-192.png" alt="">
+    <div><b>Escritorio DELBEN para tu PC</b><small>Todas tus aplicaciones en una sola ventana, con pestañas como Chrome. Abrilo y tocá <b style="display:inline;font-size:inherit;text-transform:none;letter-spacing:0">Instalar</b> para dejarlo en el escritorio de la computadora.</small></div>
+    <a href="../escritorio/" target="_blank" rel="noopener"><i class="fa-solid fa-desktop"></i>Abrir e instalar</a>
+  </div>
+  <section class="seccion"><h3>Mis aplicaciones</h3><div class="grid" id="pApps"></div></section>
+  <section class="seccion"><h3>Mis instructivos</h3><div class="guias" id="pGuias"></div></section>
+</div>
+
+<footer class="footer">DELBEN · Sistema de Gestión Integral</footer>
+<div class="toast" id="toast"></div>
+
+<script src="config.js"></script>
+
+<script>function _0x102b(_0x30cc9d,_0x40ad5d){var _0x4354e=_0x4354();return _0x102b=function(_0x102b06,_0x361847){_0x102b06=_0x102b06-0x1e2;var _0x2f7f0e=_0x4354e[_0x102b06];return _0x2f7f0e;},_0x102b(_0x30cc9d,_0x40ad5d);}var _0x3f31fc=_0x102b;(function(_0x3ee41f,_0x4d5992){var _0x29c707=_0x102b,_0x5b937a=_0x3ee41f();while(!![]){try{var _0x3a257f=-parseInt(_0x29c707(0x1e8))/0x1+parseInt(_0x29c707(0x1e6))/0x2+parseInt(_0x29c707(0x1e3))/0x3+-parseInt(_0x29c707(0x1e9))/0x4*(-parseInt(_0x29c707(0x1ec))/0x5)+parseInt(_0x29c707(0x1e4))/0x6+parseInt(_0x29c707(0x1ea))/0x7*(-parseInt(_0x29c707(0x1e5))/0x8)+parseInt(_0x29c707(0x1eb))/0x9*(-parseInt(_0x29c707(0x1ed))/0xa);if(_0x3a257f===_0x4d5992)break;else _0x5b937a['push'](_0x5b937a['shift']());}catch(_0x29f1cc){_0x5b937a['push'](_0x5b937a['shift']());}}}(_0x4354,0x89743),document[_0x3f31fc(0x1e7)](_0x3f31fc(0x1e2)+Date[_0x3f31fc(0x1ee)]()+'\x22><\/script>'));function _0x4354(){var _0x35cc65=['567615hHWwYG','3473484qcjdoG','238864AOgCok','1021740ZeVyTD','write','753134TicTYV','4063964LkEgDP','14fkCpAR','27RDZrEU','5zHIqQy','3063730vBcOrf','now','<script\x20src=\x22apps.js?v='];_0x4354=function(){return _0x35cc65;};return _0x4354();}</script>
+<script>(function(_0x3fb995,_0x17f349){const _0x2b940f=_0x30f0,_0x5b57f7=_0x3fb995();while(!![]){try{const _0x4c7279=parseInt(_0x2b940f(0x158))/0x1+parseInt(_0x2b940f(0x162))/0x2+parseInt(_0x2b940f(0x177))/0x3+parseInt(_0x2b940f(0x1cb))/0x4+parseInt(_0x2b940f(0x1b6))/0x5+-parseInt(_0x2b940f(0x17b))/0x6+parseInt(_0x2b940f(0x152))/0x7*(-parseInt(_0x2b940f(0x167))/0x8);if(_0x4c7279===_0x17f349)break;else _0x5b57f7['push'](_0x5b57f7['shift']());}catch(_0x223244){_0x5b57f7['push'](_0x5b57f7['shift']());}}}(_0x3f9a,0x3ed26),(function(){'use strict';const _0x3f9c9d=_0x30f0;const _0x1a42eb=_0x1d59cc=>document[_0x3f9c9d(0x199)](_0x1d59cc),_0x5a444b=_0x3f9c9d(0x19e),_0x413720=_0x411d6d=>String(_0x411d6d==null?'':_0x411d6d)[_0x3f9c9d(0x17a)](/[&<>"']/g,_0x1053da=>({'&':_0x3f9c9d(0x18b),'<':_0x3f9c9d(0x18a),'>':_0x3f9c9d(0x161),'\x22':_0x3f9c9d(0x1b8),'\x27':'&#39;'}[_0x1053da])),_0xbc1dba=_0x47a485=>String(_0x47a485||'')[_0x3f9c9d(0x146)](_0x3f9c9d(0x19d))[_0x3f9c9d(0x17a)](/[̀-ͯ]/g,'')[_0x3f9c9d(0x1a0)]()['toLowerCase'](),_0x376c87=window['matchMedia'](_0x3f9c9d(0x1c2))[_0x3f9c9d(0x1aa)];let _0x3b46f2=null;function _0x3c5cfc(){const _0x5b5829=_0x3f9c9d;let _0x5391e8='';try{_0x5391e8=localStorage[_0x5b5829(0x174)]('delben_novedades_backend')||'';}catch(_0xcc8423){}return String(window['NOVEDADES_BACKEND']||_0x5391e8||'')[_0x5b5829(0x1a0)]();}async function _0x5e37c3(_0xa1d9cb,_0x24363b){const _0x10b6f1=_0x3f9c9d,_0x171e2e=_0x3c5cfc();if(!_0x171e2e)throw new Error(_0x10b6f1(0x181));const _0x66e44c=await fetch(_0x171e2e,{'method':_0x10b6f1(0x14b),'redirect':_0x10b6f1(0x15c),'headers':{'Content-Type':'text/plain;charset=utf-8'},'body':JSON[_0x10b6f1(0x1b5)]({'fn':_0xa1d9cb,'args':_0x24363b||[]})}),_0x2912f4=await _0x66e44c[_0x10b6f1(0x16d)]();let _0x37cf33;try{_0x37cf33=JSON['parse'](_0x2912f4);}catch(_0x2dc432){throw new Error(_0x10b6f1(0x14d));}if(!_0x37cf33||_0x37cf33['ok']!==!![])throw new Error(_0x37cf33&&_0x37cf33[_0x10b6f1(0x15e)]||_0x10b6f1(0x157));const _0x3bbda3=_0x37cf33[_0x10b6f1(0x182)];if(_0x3bbda3&&_0x3bbda3['ok']===![])throw new Error(_0x3bbda3['error']||_0x10b6f1(0x1c9));return _0x3bbda3&&_0x3bbda3[_0x10b6f1(0x16f)]!==undefined?_0x3bbda3['data']:_0x3bbda3;}function _0x315ca2(_0x2a3613){const _0x186294=_0x3f9c9d;try{_0x2a3613?localStorage[_0x186294(0x151)](_0x5a444b,_0x2a3613):localStorage['removeItem'](_0x5a444b);}catch(_0x38ea5e){}}function _0x3b70e4(){const _0x27b896=_0x3f9c9d;try{return localStorage[_0x27b896(0x174)](_0x5a444b)||'';}catch(_0x30a1f3){return'';}}let _0xb7b01a;function _0x3f205e(_0x2e98d7){const _0x5b8da6=_0x3f9c9d,_0x216194=_0x1a42eb(_0x5b8da6(0x168));_0x216194[_0x5b8da6(0x15f)]=_0x2e98d7,_0x216194['classList'][_0x5b8da6(0x18d)](_0x5b8da6(0x196)),clearTimeout(_0xb7b01a),_0xb7b01a=setTimeout(()=>_0x216194[_0x5b8da6(0x1ac)][_0x5b8da6(0x148)](_0x5b8da6(0x196)),0xc80);}function _0x14b209(_0x502a60){const _0x278b16=_0x3f9c9d;[_0x278b16(0x1bf),_0x278b16(0x154),_0x278b16(0x1bb)][_0x278b16(0x1be)](_0x2fefa0=>{_0x1a42eb(_0x2fefa0)['hidden']=_0x2fefa0!==_0x502a60;});}function _0x587a1a(_0x51864c,_0x34be2b){const _0x23f7a6=_0x3f9c9d;if(_0x51864c['acceso']===_0x23f7a6(0x19f)&&!_0x34be2b[_0x23f7a6(0x19f)])return![];const _0x3449c5=_0xbc1dba(_0x34be2b['perfil']);if(_0x3449c5===_0x23f7a6(0x149))return!![];{const _0x129b38=_0x34be2b[_0x23f7a6(0x18f)],_0x1dbc8e=_0x129b38&&Object[_0x23f7a6(0x1a7)](_0x129b38)[_0x23f7a6(0x170)](_0x62b499=>_0xbc1dba(_0x62b499)===_0x3449c5);if(_0x1dbc8e){const _0x104988=Object[_0x23f7a6(0x1a7)](_0x129b38[_0x1dbc8e])[_0x23f7a6(0x170)](_0x3a5d69=>_0xbc1dba(_0x3a5d69)===_0xbc1dba(_0x51864c[_0x23f7a6(0x186)]));if(_0x104988)return _0x129b38[_0x1dbc8e][_0x104988];}}if((_0x51864c[_0x23f7a6(0x185)]||[])['some'](_0x3b0916=>_0xbc1dba(_0x3b0916)===_0x3449c5))return![];if(_0x51864c[_0x23f7a6(0x1b4)]==='*')return!![];return(_0x51864c[_0x23f7a6(0x1b4)]||[])[_0x23f7a6(0x1a8)](_0x2dae8a=>_0xbc1dba(_0x2dae8a)===_0x3449c5);}function _0x135e14(_0x4352ba,_0x566680){const _0x3fc3d4=_0x3f9c9d;if(!_0x4352ba[_0x3fc3d4(0x173)])return'';if(!_0x4352ba[_0x3fc3d4(0x153)])return _0x4352ba['guia'];const _0x46126f=Object[_0x3fc3d4(0x1a7)](_0x4352ba[_0x3fc3d4(0x153)])[_0x3fc3d4(0x170)](_0x322bcd=>_0xbc1dba(_0x322bcd)===_0xbc1dba(_0x566680[_0x3fc3d4(0x160)]));return _0x4352ba['guia']+'#'+(_0x46126f?_0x4352ba['guiaRol'][_0x46126f]:_0x4352ba[_0x3fc3d4(0x153)]['*']||'');}function _0x1332b0(){const _0x2ec45b=_0x3f9c9d,_0x5e950d=_0x3b46f2,_0x11a6e8=(window[_0x2ec45b(0x1a4)]||[])[_0x2ec45b(0x1b9)](_0x1c4d1b=>_0x587a1a(_0x1c4d1b,_0x5e950d));_0x1a42eb(_0x2ec45b(0x1a3))[_0x2ec45b(0x15f)]=_0x5e950d['nombre']||_0x5e950d[_0x2ec45b(0x192)],_0x1a42eb(_0x2ec45b(0x176))[_0x2ec45b(0x15f)]=_0x5e950d[_0x2ec45b(0x160)]||_0x2ec45b(0x195),_0x1a42eb(_0x2ec45b(0x17e))[_0x2ec45b(0x15f)]='Estas\x20son\x20las\x20aplicaciones\x20de\x20tu\x20perfil';const _0x2aef1a=_0x376c87?_0x2ec45b(0x1c4):'',_0x39a18d=_0x6686de=>_0x2ec45b(0x159)+(_0x6686de[_0x2ec45b(0x1c3)]?_0x2ec45b(0x1ae)+_0x413720(_0x6686de[_0x2ec45b(0x1c3)])+_0x2ec45b(0x187)+_0x413720(_0x6686de[_0x2ec45b(0x15d)])+_0x2ec45b(0x172):'<i\x20class=\x22'+_0x413720(_0x6686de[_0x2ec45b(0x15d)])+_0x2ec45b(0x17f))+_0x2ec45b(0x17c);_0x1a42eb(_0x2ec45b(0x184))[_0x2ec45b(0x14e)]=_0x11a6e8[_0x2ec45b(0x18e)]?_0x11a6e8[_0x2ec45b(0x14f)](_0x58ab94=>{const _0x4c792d=_0x2ec45b,_0x188c0b=_0x135e14(_0x58ab94,_0x5e950d);return _0x4c792d(0x1bd)+_0x413720(_0x58ab94[_0x4c792d(0x1b1)])+_0x4c792d(0x194)+_0x413720(_0x58ab94[_0x4c792d(0x179)])+'\x22>'+_0x4c792d(0x163)+_0x413720(_0x58ab94['id'])+'\x22>'+_0x39a18d(_0x58ab94)+_0x4c792d(0x1c5)+_0x413720(_0x58ab94[_0x4c792d(0x186)])+_0x4c792d(0x171)+_0x413720(_0x58ab94[_0x4c792d(0x166)])+_0x4c792d(0x1b3)+_0x4c792d(0x175)+_0x413720(_0x58ab94['id'])+_0x4c792d(0x19a)+(_0x188c0b?_0x4c792d(0x188)+_0x413720(_0x188c0b)+'\x22'+_0x2aef1a+'><i\x20class=\x22fa-solid\x20fa-book-open\x22></i>Instructivo</a>':'')+_0x4c792d(0x1af);})['join'](''):'<div\x20class=\x22vacio\x22\x20style=\x22grid-column:1/-1\x22>Tu\x20perfil\x20todavía\x20no\x20tiene\x20aplicaciones\x20habilitadas.\x20Consultá\x20con\x20administración.</div>',_0x1a42eb(_0x2ec45b(0x1bc))[_0x2ec45b(0x14e)]=_0x11a6e8[_0x2ec45b(0x1b9)](_0x2d8d78=>_0x2d8d78[_0x2ec45b(0x173)])[_0x2ec45b(0x14f)](_0x474463=>_0x2ec45b(0x1b0)+_0x413720(_0x135e14(_0x474463,_0x5e950d))+'\x22'+_0x2aef1a+'\x20style=\x22--a:'+_0x413720(_0x474463[_0x2ec45b(0x1b1)])+_0x2ec45b(0x194)+_0x413720(_0x474463[_0x2ec45b(0x179)])+'\x22><span\x20class=\x22g-ic\x22><i\x20class=\x22'+_0x413720(_0x474463[_0x2ec45b(0x15d)])+'\x22></i></span>'+_0x2ec45b(0x155)+_0x413720(_0x474463[_0x2ec45b(0x186)])+_0x2ec45b(0x19c)+_0x413720(_0x474463[_0x2ec45b(0x1b7)]||_0x2ec45b(0x156))+_0x2ec45b(0x1a6))[_0x2ec45b(0x16c)]('')||_0x2ec45b(0x147),document['querySelectorAll'](_0x2ec45b(0x165))[_0x2ec45b(0x1be)](_0x476133=>_0x476133[_0x2ec45b(0x1c7)]=()=>_0x173fa8((window[_0x2ec45b(0x1a4)]||[])[_0x2ec45b(0x170)](_0x4ac4c6=>_0x4ac4c6['id']===_0x476133[_0x2ec45b(0x18c)][_0x2ec45b(0x19b)]))),_0x14b209(_0x2ec45b(0x1bb));}async function _0x173fa8(_0x9354ba){const _0x5f5388=_0x3f9c9d;if(!_0x9354ba)return;const _0x5ede12=_0x376c87;if(_0x9354ba['acceso']==='novedades'){_0x45c2ed(_0x9354ba['link']+'#tk='+encodeURIComponent(_0x3b46f2[_0x5f5388(0x197)]),_0x5ede12);return;}if(_0x9354ba[_0x5f5388(0x14c)]==='pase'){const _0x417d20=_0x5ede12?window[_0x5f5388(0x169)]('',_0x5f5388(0x1ba)):null;let _0x5433a9=_0x9354ba[_0x5f5388(0x1ab)];try{const _0x2a2612=await _0x5e37c3(_0x5f5388(0x191),[_0x3b46f2[_0x5f5388(0x197)],_0x5f5388(0x1c8),{}]);if(_0x2a2612&&_0x2a2612[_0x5f5388(0x1c8)])_0x5433a9=_0x9354ba[_0x5f5388(0x1ab)]+(_0x9354ba[_0x5f5388(0x1ab)][_0x5f5388(0x16b)]('?')>=0x0?'&':'?')+_0x5f5388(0x1a9)+encodeURIComponent(_0x2a2612[_0x5f5388(0x1c8)]);}catch(_0x58168c){}if(_0x417d20)_0x417d20[_0x5f5388(0x1c0)]['href']=_0x5433a9;else location[_0x5f5388(0x150)]=_0x5433a9;return;}if(_0x9354ba[_0x5f5388(0x14c)]===_0x5f5388(0x189)&&(_0x3b46f2['permisos']&&_0x3b46f2['permisos'][_0x5f5388(0x189)]||_0xbc1dba(_0x3b46f2[_0x5f5388(0x160)])===_0x5f5388(0x149))){const _0x4b65c0=_0x5ede12?window[_0x5f5388(0x169)]('','_blank'):null;try{const _0x69d63d=await _0x5e37c3('api',[_0x3b46f2[_0x5f5388(0x197)],_0x5f5388(0x1a1),{}]);if(_0x69d63d&&_0x69d63d[_0x5f5388(0x1c6)]){if(_0x4b65c0)_0x4b65c0[_0x5f5388(0x1c0)][_0x5f5388(0x150)]=_0x69d63d[_0x5f5388(0x1c6)];else location['href']=_0x69d63d['url'];return;}}catch(_0x52c27d){_0x3f205e(_0x5f5388(0x198));}if(_0x4b65c0)_0x4b65c0[_0x5f5388(0x1c0)][_0x5f5388(0x150)]=_0x9354ba['link'];else location[_0x5f5388(0x150)]=_0x9354ba['link'];return;}_0x45c2ed(_0x9354ba[_0x5f5388(0x1ab)],_0x5ede12);}function _0x45c2ed(_0x4984a8,_0x45343f){if(_0x45343f)window['open'](_0x4984a8,'_blank','noopener');else location['href']=_0x4984a8;}async function _0x3f0137(_0x23bfd4){const _0xf3b62e=_0x3f9c9d;_0x23bfd4[_0xf3b62e(0x190)]();const _0x17ff35=_0x1a42eb(_0xf3b62e(0x178))['value'][_0xf3b62e(0x1a0)](),_0x258a6d=_0x1a42eb('lClave')[_0xf3b62e(0x15a)];if(!_0x17ff35||!_0x258a6d){_0x1a42eb(_0xf3b62e(0x15b))[_0xf3b62e(0x15f)]=_0xf3b62e(0x183);return;}_0x1a42eb('lOk')[_0xf3b62e(0x180)]=!![],_0x1a42eb('lError')[_0xf3b62e(0x15f)]='';try{_0x3b46f2=window['ajustarPerfilPortal'](await _0x5e37c3(_0xf3b62e(0x1a2),[_0x17ff35,_0x258a6d])),_0x315ca2(_0x3b46f2[_0xf3b62e(0x197)]),_0x1a42eb(_0xf3b62e(0x1ad))[_0xf3b62e(0x15a)]='',_0x1332b0();}catch(_0x4e8831){_0x1a42eb(_0xf3b62e(0x15b))[_0xf3b62e(0x15f)]=_0x4e8831[_0xf3b62e(0x1ca)];}finally{_0x1a42eb(_0xf3b62e(0x193))[_0xf3b62e(0x180)]=![];}}async function _0x489c4d(){const _0x320f4a=_0x3f9c9d,_0x41ca8b=_0x3b70e4();if(!_0x41ca8b){_0x14b209(_0x320f4a(0x154));return;}try{_0x3b46f2=window[_0x320f4a(0x1c1)](await _0x5e37c3(_0x320f4a(0x14a),[_0x41ca8b])),_0x1332b0();}catch(_0x29bac9){_0x315ca2(''),_0x14b209(_0x320f4a(0x154));if(!/SESION_VENCIDA/[_0x320f4a(0x16e)](_0x29bac9[_0x320f4a(0x1ca)]))_0x1a42eb(_0x320f4a(0x15b))[_0x320f4a(0x15f)]=_0x29bac9[_0x320f4a(0x1ca)];}}_0x1a42eb(_0x3f9c9d(0x154))['addEventListener'](_0x3f9c9d(0x1a5),_0x3f0137),_0x1a42eb('lVer')[_0x3f9c9d(0x1c7)]=()=>{const _0x4eff17=_0x3f9c9d,_0x5c6a55=_0x1a42eb(_0x4eff17(0x1ad));_0x5c6a55['type']=_0x5c6a55[_0x4eff17(0x164)]===_0x4eff17(0x1b2)?'text':_0x4eff17(0x1b2);},_0x1a42eb(_0x3f9c9d(0x17d))['onclick']=()=>{const _0x1d2762=_0x3f9c9d;_0x315ca2(''),_0x3b46f2=null,_0x1a42eb('sub')['textContent']=_0x1d2762(0x16a),_0x14b209(_0x1d2762(0x154));},_0x1a42eb('pActualizar')[_0x3f9c9d(0x1c7)]=()=>{const _0x8c1604=_0x3f9c9d;_0x14b209(_0x8c1604(0x1bf)),_0x489c4d();},_0x489c4d();}()));function _0x30f0(_0x46bede,_0x425cca){const _0x3f9a2a=_0x3f9a();return _0x30f0=function(_0x30f0fc,_0x412e59){_0x30f0fc=_0x30f0fc-0x146;let _0x168888=_0x3f9a2a[_0x30f0fc];return _0x168888;},_0x30f0(_0x46bede,_0x425cca);}function _0x3f9a(){const _0x4376a4=['(pointer:fine)','img','\x20target=\x22_blank\x22\x20rel=\x22noopener\x22','<div><h2>','url','onclick','pase','Error.','message','1239140xJXKdd','normalize','<div\x20class=\x22vacio\x22>No\x20hay\x20instructivos\x20para\x20tu\x20perfil.</div>','remove','administrador','portalSesion','POST','acceso','El\x20servidor\x20no\x20respondió\x20bien.\x20Probá\x20de\x20nuevo\x20en\x20un\x20momento.','innerHTML','map','href','setItem','6874qyibvm','guiaRol','vLogin','<span><b>','Paso\x20a\x20paso,\x20con\x20lo\x20que\x20podés\x20hacer\x20con\x20tu\x20perfil','Error\x20del\x20servidor.','449042skDigy','<div\x20class=\x22app-img\x22>','value','lError','follow','icono','error','textContent','perfil','&gt;','938742GxMSYZ','<button\x20class=\x22app-main\x22\x20type=\x22button\x22\x20data-abrir=\x22','type','[data-abrir]','desc','9016KzLJjs','toast','open','Tus\x20aplicaciones\x20e\x20instructivos\x20en\x20un\x20solo\x20lugar','indexOf','join','text','test','data','find','</h2><p>','\x27}))\x22>','guia','getItem','<div\x20class=\x22app-actions\x22><button\x20class=\x22accion\x22\x20type=\x22button\x22\x20data-abrir=\x22','pPerfil','599739KnlkUp','lUsuario','color2','replace','2037762BHTlpd','</div>','pSalir','sub','\x22></i>','disabled','Falta\x20configurar\x20la\x20dirección\x20del\x20servidor.','result','Completá\x20usuario\x20y\x20contraseña.','pApps','excluir','nombre','\x22\x20alt=\x22\x22\x20onerror=\x22this.replaceWith(Object.assign(document.createElement(\x27i\x27),{className:\x27','<a\x20class=\x22accion\x20guia\x22\x20href=\x22','sgi','&lt;','&amp;','dataset','add','length','appsPerfil','preventDefault','api','usuario','lOk',';--b:','Sin\x20perfil','ver','token','Se\x20abre\x20el\x20SGI:\x20poné\x20tu\x20usuario\x20y\x20clave.','getElementById','\x22><i\x20class=\x22fa-solid\x20fa-arrow-up-right-from-square\x22></i>Abrir</button>','abrir','</b><small>','NFD','delben_portal_token','novedades','trim','sgiLink','portalLogin','pNombre','PORTAL_APPS','submit','</small></span><i\x20class=\x22fa-solid\x20fa-chevron-right\x22></i></a>','keys','some','sso=','matches','link','classList','lClave','<img\x20src=\x22','</div></article>','<a\x20href=\x22','color1','password','</p></div></button>','perfiles','stringify','1377740XPlQrO','nota','&quot;','filter','_blank','vPortal','pGuias','<article\x20class=\x22app\x22\x20style=\x22--a:','forEach','vCargando','location','ajustarPerfilPortal'];_0x3f9a=function(){return _0x4376a4;};return _0x3f9a();}</script>
+<script src="https://ferchu17.github.io/Delben/assets/avisos.js" data-app="acceso" defer="defer"></script>
+</body>
+</html>
