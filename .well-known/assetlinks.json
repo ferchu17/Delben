@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "ar.com.delben.rondas",
+   "sha256_cert_fingerprints": [
+    "A4:6C:54:3B:29:A5:89:D2:8A:A3:A4:D6:A9:33:4A:08:22:C7:D6:18:B0:F9:F7:5A:7D:D7:95:8D:17:03:BE:11"
+   ]
+  }
+ }
+]
