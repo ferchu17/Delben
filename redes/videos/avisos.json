@@ -1,0 +1,149 @@
+{
+ "_nota": "Lo escribe la tarea diaria de redes (Buffer). El bot de Telegram (avisarPublicacionesRedes en sgi-app/apps-script/PuenteGitHub.gs) lo lee cada 30 min y le manda a Fernando cada publicación nueva. Guardar solo las últimas 20.",
+ "avisos": [
+  {
+   "id": "2026-12-05-redes",
+   "fecha": "2026-12-05",
+   "tema": "Flota",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-05-3.mp4",
+   "texto": "🚗 ¿Sabés en qué estado están tus móviles hoy?\n\nCon DELBEN el control de flota se hace todos los días desde el celular:\n✅ Control diario con fotos\n📄 Informe en PDF directo al supervisor\n🛣️ Kilometraje y vencimientos siempre a mano\n\nMenos papeles, más control. Escribinos por WhatsApp al 11 4088-7543 📲\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n#DELBEN #DelbenSGI #ControlDeFlota #GestionDeFlota #Moviles #SeguridadPrivada #Gestion #Pymes",
+   "detalle": "Instagram 12:00"
+  },
+  {
+   "id": "2026-12-06-redes",
+   "fecha": "2026-12-06",
+   "tema": "Minuta operativa",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-06-3.mp4",
+   "texto": "📋 ¿Cada servicio tiene su minuta operativa al día?\n\nCon DELBEN la supervisión queda registrada desde el celular:\n✅ Recorridas y novedades\n📸 Fotos y PDF automático\n🗂️ Historial por cliente\n\nTodo ordenado y a mano cuando lo necesitás. Escribinos por WhatsApp al 11 4088-7543 📲\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n#DELBEN #DelbenSGI #MinutaOperativa #Supervision #SeguridadPrivada #Gestion #Pymes",
+   "detalle": "Instagram 12:00"
+  },
+  {
+   "id": "2026-12-07-redes",
+   "fecha": "2026-12-07",
+   "tema": "Documentación",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-07-2.mp4",
+   "detalle": "Instagram 13:00 · LinkedIn 12:30 · X 15:00",
+   "texto": "📂 ¿Los papeles del personal y de los vehículos están en mil carpetas?\n\nCon DELBEN tenés toda la documentación en un solo lugar:\n✅ Personal, vehículos y ART\n⏰ Vencimientos avisados a tiempo\n📲 Se comparte en un toque\n\nMenos búsquedas, más orden. Escribinos por WhatsApp al 11 4088-7543 💬\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n#DELBEN #DelbenSGI #Documentacion #Vencimientos #SeguridadPrivada #Gestion #Pymes"
+  },
+  {
+   "id": "2026-12-11-redes",
+   "fecha": "2026-12-11",
+   "tema": "pantallas · licencias con firma digital · abono mensual a medida · lofi",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-11-v2.mp4",
+   "detalle": "Instagram 13:00 · LinkedIn 12:30 · X 15:00",
+   "texto": "¿Todavía firmás licencias en papel? 📝\n\nCon DELBEN el personal pide la licencia desde el celular y el supervisor la aprueba con firma digital ✍️📱 Vacaciones, estudio, días personales… todo queda guardado y a mano, sin planillas que se pierden.\n\n💼 Pagás un abono mensual a la medida de lo que tu empresa necesita.\n📲 Escribinos por WhatsApp: 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #Licencias #FirmaDigital #RecursosHumanos #GestionDePersonal #Pymes"
+  },
+  {
+   "id": "2026-12-12-redes",
+   "fecha": "2026-12-12",
+   "tema": "antes_despues · control de combustible · elegís solo los módulos que usás · electronica",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-12-v2.mp4",
+   "detalle": "Instagram 12:00 · LinkedIn 12:30 · X 15:00",
+   "texto": "⛽ ¿Sabés cuánto combustible gasta cada móvil de tu empresa?\n\nChau tickets en la guantera y kilometraje anotado a mano 📝❌\nCon Delben cada carga queda registrada con foto y litros 📸, ves el kilometraje por móvil y sacás el resumen del mes en PDF, desde el celular o la PC 📱💻\n\n✅ Elegís solo los módulos que usás: pagás solo lo que usás y sumás más cuando quieras.\n\n📲 Escribinos por WhatsApp: 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #ControlDeCombustible #Flota #GestionEmpresarial #Pymes #Seguridad"
+  },
+  {
+   "id": "2026-12-12-redes-voz",
+   "fecha": "2026-12-12",
+   "tema": "antes_despues · control de combustible · elegís solo los módulos que usás · corporativa · voz Andrea (versión CON VOZ, usá esta)",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-12-v3.mp4",
+   "detalle": "X 15:00 con voz (Instagram y LinkedIn ya habían salido sin voz)",
+   "texto": "⛽ ¿Sabés cuánto combustible gasta cada móvil de tu empresa?\n\nChau tickets en la guantera y kilometraje anotado a mano 📝❌\nCon Delben cada carga queda registrada con foto y litros 📸, ves el kilometraje por móvil y sacás el resumen del mes en PDF, desde el celular o la PC 📱💻\n\n✅ Elegís solo los módulos que usás: pagás solo lo que usás y sumás más cuando quieras.\n\n📲 Escribinos por WhatsApp: 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #ControlDeCombustible #Flota #GestionEmpresarial #Pymes #Seguridad"
+  },
+  {
+   "id": "2026-12-13-redes",
+   "fecha": "2026-12-13",
+   "tema": "problema · informes de novedades con fotos y PDF · pedí una demostración sin compromiso · acustica · voz Francisco",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-13-v2.mp4",
+   "detalle": "Instagram 12:00, LinkedIn 12:30, X 15:00 (domingo 13/12)",
+   "texto": "📸 ¿Pasó algo en el servicio y nadie lo anotó? ¿Las fotos del incidente quedaron perdidas en el chat?\n\nCon Delben, cada novedad se carga desde el puesto con fotos 📱, el supervisor la ve al instante 🔔 y el informe sale en PDF listo para enviar 📄\n\n✅ Pedí una demostración sin compromiso y mirá cómo funciona en tu empresa.\n\n📲 Escribinos por WhatsApp: 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #InformesDeNovedades #SeguridadPrivada #GestionEmpresarial #Supervisores #Pymes"
+  },
+  {
+   "id": "2026-12-14-redes",
+   "fecha": "2026-12-14",
+   "tema": "textos · todo desde el celular o la PC · sirve para cualquier rubro · paleta verde · música pop · sin voz",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-14-v2.mp4",
+   "detalle": "Lunes 14/12: LinkedIn 12:30, Instagram reel 13:00, X 15:00, Instagram historia 19:00",
+   "texto": "📱 Manejá tu empresa desde el bolsillo: presentismo, novedades, licencias, documentación e informes en PDF, todo desde el celular o la PC, estés donde estés.\n✅ Sirve para cualquier rubro: seguridad, limpieza, salud, transporte, comercio... Contanos el tuyo y lo adaptamos.\n💬 WhatsApp 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #GestionEmpresarial #Pymes #SoftwareDeGestion #GestionDePersonal #Argentina"
+  },
+  {
+   "id": "2026-12-15-redes",
+   "fecha": "2026-12-15",
+   "tema": "pantallas · stock e indumentaria con QR · adaptamos el sistema a cómo trabaja tu empresa · paleta naranja · música tranquila · con voz Andrea",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-15-v2.mp4",
+   "detalle": "Martes 15/12: LinkedIn 12:30, Instagram reel 13:00, X 15:00, Instagram historia 19:00",
+   "texto": "📦 ¿Sabés cuánto stock te queda en el depósito? Dejá de contar ropa a mano: escaneás el QR 📲, actualizás el stock al instante y cada entrega de indumentaria queda registrada ✅\n\n🛠️ Adaptamos el sistema a cómo trabaja tu empresa, con abono mensual.\n💬 WhatsApp 11 4088-7543\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #ControlDeStock #Indumentaria #CodigoQR #GestionEmpresarial #Pymes"
+  },
+  {
+   "id": "2026-12-18-redes",
+   "fecha": "2026-12-18",
+   "tema": "antes_despues · presentismo en vivo · abono mensual a medida · paleta azul · música electronica · sin voz",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-18-v2.mp4",
+   "detalle": "Viernes 18/12: LinkedIn 12:30, Instagram reel 13:00, X 15:00, Instagram historia 19:00",
+   "texto": "🛡️ Control de presentismo para empresas de seguridad: ¿sabés quién está en cada puesto ahora mismo?\n\nCon Delben, el vigilador da el presente con el QR del puesto 📲, ves en vivo quién está en cada objetivo 👀 y si alguien ficha lejos del QR, al supervisor le queda marcado ⚠️. Las horas diurnas y nocturnas quedan sumadas para facturar ✅\n\n💼 Abono mensual a medida de tu empresa.\n💬 WhatsApp 11 4088-7543\n\n¿Cómo controlan hoy los relevos en tus objetivos?\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #SeguridadPrivada #ControlDePresentismo #Vigiladores"
+  },
+  {
+   "id": "2026-12-19-redes",
+   "fecha": "2026-12-19",
+   "tema": "problema · horas a facturar y horarios de cobertura · empezás con lo que necesitás y sumás módulos cuando quieras · paleta rojo · música acustica · sin voz",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-19-v2.mp4",
+   "detalle": "Sábado 19/12: Instagram reel 12:00, LinkedIn 12:30, X 15:00, Instagram historia 19:00",
+   "texto": "⏱️ Horas a facturar y cobertura de servicios para empresas de seguridad privada: ¿sabés a mitad de mes cuántas horas vas a facturar?\n\nCon Delben ves las horas a facturar por objetivo y período 📊, comparás las horas contratadas con las realizadas 🔎 y sabés cuántos vigiladores necesita cada servicio, de día y de noche 🛡️. Se acabó sumar planillas a mano a fin de mes.\n\n✅ Empezás con lo que necesitás y sumás módulos cuando quieras, con abono mensual.\n\n📲 WhatsApp 11 4088-7543\n\n¿Cuánto tardan hoy en armar las horas para facturar?\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #SeguridadPrivada #HorasAFacturar #VigiladoresYSupervisores"
+  },
+  {
+   "id": "2026-12-20-redes",
+   "fecha": "2026-12-20",
+   "tema": "textos · pedido de explicaciones (descargos) · pedí una demostración sin compromiso · turquesa · pop · sin voz",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-20-v2.mp4",
+   "detalle": "Instagram reel 12:00, LinkedIn 12:30, X 15:00, historia de Instagram 19:00 (domingo 20/12)",
+   "texto": "Descargos firmados desde el celular para empresas de seguridad privada 📝📱\n¿Todavía hacés los pedidos de explicaciones en papel? Con DELBEN el supervisor carga el pedido, el vigilador lo lee, responde y firma desde el celular, y queda el PDF guardado ✅\n👉 Pedí una demostración sin compromiso\n📲 WhatsApp 11 4088-7543\n\n¿Cómo manejan hoy los descargos de los vigiladores en tu empresa?\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #SeguridadPrivada #Vigiladores #FirmaDigital"
+  },
+  {
+   "id": "2026-12-21-redes",
+   "fecha": "2026-12-21",
+   "tema": "pantallas · documentación (ART, seguros, vehículos) · elegís solo los módulos que usás · violeta · corporativa · sin voz",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-21-v2.mp4",
+   "detalle": "Instagram reel 13:00 · LinkedIn 12:30 · X 15:00 · Instagram historia 19:00",
+   "texto": "Documentación de ART, seguros y móviles para empresas de seguridad privada 🛡️📂\n\n¿El objetivo te pide la ART del vigilador o la póliza del móvil? Con DELBEN, el supervisor la busca en el celular y se la manda por mail al cliente en el momento 📲✉️\nCédula verde, VTV, pólizas, ART y seguro de vida, siempre a mano.\n\n🧩 Elegís solo los módulos que usás: documentación, presentismo, rondines, novedades y más. Con abono mensual.\n📲 WhatsApp 11 4088-7543\n\n¿Cuánto tardan hoy en conseguir una póliza cuando el cliente la pide?\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #SeguridadPrivada #EmpresasDeSeguridad #Vigiladores"
+  },
+  {
+   "id": "2026-12-22-redes",
+   "fecha": "2026-12-22",
+   "tema": "antes_despues · minuta operativa del servicio · adaptamos el sistema a cómo trabaja tu empresa · verde · electronica · sin voz",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-22-v2.mp4",
+   "detalle": "LinkedIn 12:30 (carrusel) · Instagram reel 13:00 · X 15:00 · Instagram historia 19:00",
+   "texto": "Minuta operativa del servicio para empresas de seguridad privada 🛡️📋\n\n¿El libro de guardia sigue en papel? Con DELBEN, el encargado arma la minuta en el celular durante la guardia: personal del turno con horas diurnas y nocturnas calculadas solas, novedades con hora, recorridas del rondín y fotos 📲📸\nAl terminar, la minuta sale en PDF por mail al servicio y al supervisor ✉️\n\n⚙️ Adaptamos el sistema a cómo trabaja tu empresa, con abono mensual.\n📲 WhatsApp 11 4088-7543\n\n¿Cómo le llega hoy el informe de la guardia a tu supervisor?\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #SeguridadPrivada #MinutaOperativa #Vigiladores"
+  },
+  {
+   "id": "2026-12-23-redes",
+   "fecha": "2026-12-23",
+   "tema": "problema · control de móviles/flota · abono mensual a medida · naranja · acustica · sin voz",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-23-v2.mp4",
+   "detalle": "LinkedIn 12:30 · Instagram reel 13:00 · X 15:00 · Instagram historia 19:00",
+   "texto": "Control de móviles para empresas de seguridad privada 🚔📋\n\n¿Cómo entregaron la camioneta del turno noche? Con DELBEN, el vigilador o supervisor hace el control del móvil desde el celular: patente, kilometraje, objetivo y guardia entrante o saliente 📲\nInspección ítem por ítem (luces, neumáticos, rueda de auxilio…), marcando \"Sin Novedad\" o \"Con Novedad\", y 4 fotos del vehículo 📸\nAl guardar, el informe en PDF le llega por mail al supervisor ✉️\n\n💼 Abono mensual a medida de tu empresa de seguridad.\n📲 WhatsApp 11 4088-7543\n\n¿Cómo controlan hoy el estado de los móviles en cada relevo?\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #SeguridadPrivada #ControlDeMoviles #Vigiladores"
+  },
+  {
+   "id": "2026-12-24-redes",
+   "fecha": "2026-12-24",
+   "tema": "textos · control de rondas con QR · empezás con lo que necesitás y sumás módulos · rojo · lofi · con voz Tomás",
+   "tipo": "video",
+   "url": "https://delbensgi.com.ar/redes/videos/2026-12-24-v2.mp4",
+   "detalle": "Hoy jueves 24/12: LinkedIn 12:30 (carrusel paso a paso), Instagram reel 13:00, X 15:00, Instagram historia 19:00",
+   "texto": "🛡️ Control de rondas con QR para empresas de seguridad privada: ¿tu rondín pasó por todos los puntos?\n\n📍 El vigilador marca cada punto de la recorrida desde el celular.\n📸 Si hay una novedad, la anota o la dicta y saca la foto en el momento.\n📋 La recorrida pasa sola a la Minuta Operativa del turno, sin copiar nada.\n\n✅ Empezás con lo que necesitás y sumás módulos cuando quieras, con abono mensual.\n\n📲 WhatsApp 11 4088-7543\n\n¿Cómo controlan hoy las rondas en tus objetivos?\n\nDelben SGI\nSistema de Gestión Integral\nwww.delbensgi.com.ar\n\n#DELBEN #DelbenSGI #SeguridadPrivada #ControlDeRondas #Vigiladores"
+  }
+ ]
+}
